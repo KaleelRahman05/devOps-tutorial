@@ -1,5 +1,5 @@
 def add(a,b):
     return a+b
-a=5
-b=10
+a=int(input("Enter a number: "))
+b=int(input("Enter another number: "))
 print(add(a,b))
